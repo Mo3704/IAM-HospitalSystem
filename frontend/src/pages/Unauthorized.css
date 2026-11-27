@@ -1,0 +1,93 @@
+/* ===== Unauthorized Page ===== */
+.unauthorized-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg-primary);
+    position: relative;
+    overflow: hidden;
+}
+
+.unauthorized-page::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(239, 68, 68, 0.1) 0%, transparent 70%);
+}
+
+.unauthorized-card {
+    background: var(--bg-card);
+    border-radius: var(--radius-xl);
+    padding: 56px 48px;
+    text-align: center;
+    box-shadow: var(--shadow-xl);
+    max-width: 440px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    position: relative;
+    z-index: 1;
+    animation: slideUp 0.5s ease;
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.unauthorized-card .icon {
+    font-size: 72px;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.unauthorized-card h1 {
+    background: var(--gradient-accent);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin: 0 0 16px;
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.unauthorized-card p {
+    color: var(--text-secondary);
+    margin: 0 0 8px;
+    font-size: 1rem;
+}
+
+.unauthorized-card .hint {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 28px;
+    padding: 14px 28px;
+    background: var(--gradient-primary);
+    color: white;
+    text-decoration: none;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    box-shadow: var(--shadow-glow);
+    transition: all var(--transition-normal);
+}
+
+.back-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 30px rgba(99, 102, 241, 0.5);
+}

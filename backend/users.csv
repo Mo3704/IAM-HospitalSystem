@@ -1,0 +1,6 @@
+Username,Email,Password,Role,FirstName,LastName
+admin1,admin1@hospital.com,Admin@123,admin,Admin,User
+doctor1,doctor1@hospital.com,Doctor@123,doctor,John,Smith
+doctor2,doctor2@hospital.com,Doctor@123,doctor,Sarah,Johnson
+nurse1,nurse1@hospital.com,Nurse@123,nurse,Emily,Davis
+nurse2,nurse2@hospital.com,Nurse@123,nurse,Michael,Brown

@@ -1,0 +1,237 @@
+/* Hospital Management System - Premium Dark Keycloak Theme */
+/* Matches the React Frontend Aesthetics */
+
+/* ===== Google Fonts ===== */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+:root {
+  /* Colors - Matching frontend/src/index.css */
+  --primary: #6366f1;
+  --primary-dark: #4f46e5;
+  --primary-light: #818cf8;
+  --bg-primary: #0f172a;
+  --bg-secondary: #1e293b;
+  --bg-card: rgba(30, 41, 59, 0.7);
+  --bg-input: rgba(15, 23, 42, 0.6);
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --danger: #ef4444;
+  --success: #10b981;
+
+  --gradient-primary: linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  --shadow-glow: 0 0 20px rgba(99, 102, 241, 0.5);
+  --overlay-bg: radial-gradient(circle at 15% 50%, rgba(99, 102, 241, 0.15), transparent 25%),
+    radial-gradient(circle at 85% 30%, rgba(244, 63, 94, 0.15), transparent 25%);
+}
+
+/* Base Styles */
+body {
+  background-color: var(--bg-primary) !important;
+  background-image: var(--overlay-bg) !important;
+  background-attachment: fixed !important;
+  font-family: 'Outfit', sans-serif !important;
+  color: var(--text-primary) !important;
+  min-height: 100vh;
+  margin: 0;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+/* Layout Reset */
+.login-pf-page {
+  padding: 20px !important;
+}
+
+#kc-content {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* Card Styling - Glassmorphism */
+#kc-content-wrapper {
+  background: var(--bg-card) !important;
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 24px !important;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5) !important;
+  padding: 40px !important;
+  max-width: 480px !important;
+  margin: 0 auto !important;
+}
+
+/* Header & Logo */
+#kc-header-wrapper {
+  text-align: center;
+  margin-bottom: 24px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: none !important;
+}
+
+#kc-header-wrapper::before {
+  content: "🏥";
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 0 20px rgba(99, 102, 241, 0.4));
+  animation: pulse 3s infinite ease-in-out;
+}
+
+/* Hide default text if needed and replace with styled text */
+#kc-page-title {
+  font-size: 1.5rem !important;
+  font-weight: 700 !important;
+  text-align: center !important;
+  color: var(--text-primary) !important;
+  margin-bottom: 32px !important;
+  text-transform: uppercase !important;
+  letter-spacing: 1px !important;
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Input Fields */
+#kc-form input.form-control,
+.pf-c-form-control {
+  background: var(--bg-input) !important;
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  border-radius: 12px !important;
+  color: var(--text-primary) !important;
+  padding: 14px 16px !important;
+  font-size: 1rem !important;
+  transition: all 0.3s ease !important;
+  height: auto !important;
+}
+
+#kc-form input.form-control:focus,
+.pf-c-form-control:focus {
+  border-color: var(--primary) !important;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2) !important;
+  outline: none !important;
+  background: rgba(15, 23, 42, 0.8) !important;
+}
+
+/* Labels */
+label.control-label,
+.pf-c-form__label-text {
+  color: var(--text-secondary) !important;
+  font-size: 0.9rem !important;
+  font-weight: 500 !important;
+  margin-bottom: 8px !important;
+  display: block;
+}
+
+/* Buttons */
+#kc-login,
+input[type="submit"],
+.pf-c-button.pf-m-primary {
+  background: var(--gradient-primary) !important;
+  border: none !important;
+  border-radius: 12px !important;
+  color: white !important;
+  padding: 14px 24px !important;
+  font-size: 1rem !important;
+  font-weight: 600 !important;
+  width: 100% !important;
+  cursor: pointer !important;
+  box-shadow: var(--shadow-glow) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-top: 24px !important;
+}
+
+#kc-login:hover,
+input[type="submit"]:hover,
+.pf-c-button.pf-m-primary:hover {
+  transform: translateY(-2px) !important;
+  box-shadow: 0 0 30px rgba(99, 102, 241, 0.6) !important;
+}
+
+/* Links */
+#kc-form-options a,
+#kc-registration a,
+a.link {
+  color: var(--primary-light) !important;
+  text-decoration: none !important;
+  font-size: 0.9rem !important;
+  transition: color 0.2s !important;
+}
+
+#kc-form-options a:hover,
+#kc-registration a:hover {
+  color: var(--primary) !important;
+}
+
+/* Alerts / Messages */
+.alert-error,
+.pf-c-alert.pf-m-danger {
+  background: rgba(239, 68, 68, 0.1) !important;
+  border: 1px solid rgba(239, 68, 68, 0.2) !important;
+  color: var(--danger) !important;
+  border-radius: 12px !important;
+  padding: 12px !important;
+  font-size: 0.9rem !important;
+}
+
+.pf-c-alert__icon {
+  color: var(--danger) !important;
+}
+
+/* Helpers */
+.checkbox label {
+  color: var(--text-secondary) !important;
+  font-size: 0.9rem !important;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+#kc-content-wrapper {
+  animation: fadeIn 0.4s ease-out;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  50% {
+    transform: scale(1.1);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* Remove default pattern */
+.login-pf-page {
+  background: none !important;
+}
+
+/* Footer area fix */
+#kc-info-wrapper {
+  background: transparent !important;
+  color: var(--text-muted) !important;
+  border: none !important;
+  font-size: 0.85rem !important;
+}
