@@ -4,20 +4,6 @@ A secure Hospital Management System with Keycloak Identity and Access Management
 
 ---
 
-## 👥 Team Members
-
-| Name | Student ID |
-|------|------------|
-| Ahmed Yasser Ahmed | 2205106 |
-| Mohamed Ahmed Ramadan | 2205043 |
-| Mohamed Abderlrahman Awad | 22050114 |
-| Omar Ahmed Hemaid | 2205213 |
-| Mohamed Ahmed Elesh | 2205044 |
-| Hossam Ahmed Eldosoky | 2205097 |
-| Abdelrahman Ayman Elsayed Warshan | 2205197 |
-
----
-
 ## 🏗️ System Architecture
 
 ```
